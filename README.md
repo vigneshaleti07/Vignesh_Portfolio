@@ -18,6 +18,11 @@ A responsive, multi-page developer portfolio built with HTML, CSS, and JavaScrip
 - SQLite
 - Git and GitHub
 
+## Interface
+
+- Persistent dark and light themes
+- Subtle entrance animations that respect reduced-motion preferences
+
 ## Project Structure
 
 - `public/` — Website pages, styles, scripts, and assets
